@@ -26,7 +26,8 @@ Los invitamos además a revisar nuestro programa de [**Doctorado en Informática
 
 A continuación, encontrarán enlaces y material relacionado al Curso en sus distintas jornadas.
 
-### Módulos prácticos para Quimioinformática:
+### Material de descarga y enlaces de interés:
+
 - [Día 1: Introducción a flujos de trabajo con KNIME ](https://drive.google.com/file/d/1KmsldIuVi52zfNjatyl2JqRQs5IRm7iY/view?usp=sharing):
 _Este cuaderno de Google Colab permite la manipulación y transformación de formatos de moléculas pequeñas utilizando herramientas como Meeko, Scrubber y Openbabel_
 
