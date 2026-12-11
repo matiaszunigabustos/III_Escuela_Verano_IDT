@@ -1,7 +1,7 @@
 
 <img src="https://github.com/raulxbstk/EscuelaIDT-2025/blob/main/Images/IDT%202025_transparente.png" width="35%">
 
-<img src="https://github.com/matiaszunigabustos/img_files/blob/main/IIEscuela-03.jpg" width="35%">
+<img src="https://github.com/matiaszunigabustos/img_files/blob/main/IIEscuela-03.jpg">
 
 # III Escuela de Verano IDT-UTEM: Biología y Química en la era digital. 
 
