@@ -1,6 +1,8 @@
 
 <img src="https://github.com/raulxbstk/EscuelaIDT-2025/blob/main/Images/IDT%202025_transparente.png" width="35%">
 
+<img src="https://github.com/matiaszunigabustos/img_files/blob/main/IIEscuela-03.jpg" width="35%">
+
 # III Escuela de Verano IDT-UTEM: Biología y Química en la era digital. 
 
 La III Escuela de Verano IDT-UTEM ofrece una introducción práctica a herramientas computacionales aplicadas al análisis de datos biológicos y al estudio de moléculas. Está dirigida a estudiantes de pregrado y postgrado de áreas químicas, biológicas y biomédicas, así como a profesionales interesados. Los cursos comienzan desde conceptos y herramientas básicas; no se requieren conocimientos previos de programación ni experiencia computacional.
