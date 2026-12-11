@@ -28,8 +28,8 @@ A continuación, encontrarán enlaces y material relacionado al Curso en sus dis
 
 ### Material de descarga y enlaces de interés:
 
-- [Día 1: Introducción a flujos de trabajo con KNIME ](https://drive.google.com/file/d/1KmsldIuVi52zfNjatyl2JqRQs5IRm7iY/view?usp=sharing):
-_Este cuaderno de Google Colab permite la manipulación y transformación de formatos de moléculas pequeñas utilizando herramientas como Meeko, Scrubber y Openbabel_
+- [Día 1: Introducción a flujos de trabajo con KNIME ](https://drive.google.com/drive/folders/1tNo-96HIrlWgYJUWwLtTRvMRWp1LbiO5?usp=drive_link):
+_A través de un curso desde cero de KNIME podrás aprender a manipular y hacer análisis de datos sin programar, además de utilizar también la herramienta de RDKit para análisis de moléculas en química computacional_
 
 - [Día 2: Representación digital de moléculas ](https://drive.google.com/file/d/1w4eRhotTUwq3H-JAjWpeDBNChYR1ie_M/view?usp=sharing):
 _Este cuaderno de Google Colab se presenta como una guía para la preparación de archivos de macromoléculas y moléculas pequeñas, utilizando herramientas como CHARMM-GUI, VMD, Openbabel, Autodocktools, entre otras, para ejecutar docking molecular a través de software Autodock-Vina y Autodock-GPU. El cuaderno comprende etapas de preparación de receptores proteicos, así como también la manipulación de distintos formatos de archivos de moléculas y su transformación._
