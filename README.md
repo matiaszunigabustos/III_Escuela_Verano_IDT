@@ -24,20 +24,18 @@ Los invitamos además a revisar nuestro programa de [**Doctorado en Informática
 
 ## Material de formación práctica en bioinformática
 
-A continuación, encontrará los enlaces a los vídeos previos al curso y a los cuadernos de Google Colab para los módulos prácticos.
+A continuación, encontrarán enlaces y material relacionado al Curso en sus distintas jornadas.
 
 ### Módulos prácticos para Quimioinformática:
-- [Manipulación de archivos](https://drive.google.com/file/d/1KmsldIuVi52zfNjatyl2JqRQs5IRm7iY/view?usp=sharing):
+- [Día 1: Introducción a flujos de trabajo con KNIME ](https://drive.google.com/file/d/1KmsldIuVi52zfNjatyl2JqRQs5IRm7iY/view?usp=sharing):
 _Este cuaderno de Google Colab permite la manipulación y transformación de formatos de moléculas pequeñas utilizando herramientas como Meeko, Scrubber y Openbabel_
 
-- [Docking Molecular](https://drive.google.com/file/d/1w4eRhotTUwq3H-JAjWpeDBNChYR1ie_M/view?usp=sharing):
+- [Día 2: Representación digital de moléculas ](https://drive.google.com/file/d/1w4eRhotTUwq3H-JAjWpeDBNChYR1ie_M/view?usp=sharing):
 _Este cuaderno de Google Colab se presenta como una guía para la preparación de archivos de macromoléculas y moléculas pequeñas, utilizando herramientas como CHARMM-GUI, VMD, Openbabel, Autodocktools, entre otras, para ejecutar docking molecular a través de software Autodock-Vina y Autodock-GPU. El cuaderno comprende etapas de preparación de receptores proteicos, así como también la manipulación de distintos formatos de archivos de moléculas y su transformación._
 - [Archivo de Proteina Tubulina Prepararda](https://drive.google.com/file/d/13yNoZ1McojnT2BjDS9W3wGDL2VCHmbx2/view?usp=sharing)
 
-- [Relación cuantitativa estructura-actividad (Quantitative structure-activity relationship, QSAR)](https://drive.google.com/drive/folders/1CIf_1hinSwKwGmmzV5LHUOxBrbXpTeXE?usp=drive_link):
+- [Día 3: Imágenes de moléculas para productos científicos](https://drive.google.com/drive/folders/1CIf_1hinSwKwGmmzV5LHUOxBrbXpTeXE?usp=drive_link):
 _Descripcion: Aqui encontraremos materiales para realizar la parte practica de la clase correspondiente a los estudios QSAR. Tendremos dos programas libres que corren sobre java (instalan su propio entorno si hace falta) uno para el cálculo de los de los descriptores moleculares y el otro para el desarrollo de modelos QSAR. Además en la carpeta tendremos la base de datos de los compuestos que emplearemos como ejemplo en la parte práctica del curso._
-- [Material QSAR 2026](https://drive.google.com/drive/folders/1yjhl2-QuGIUTuWFH1R6WgJq4_PXyJsmi?usp=sharing)
-
 
 #### Presentaciones curso Quimioinformática:
 
