@@ -29,13 +29,13 @@ A continuación, encontrarán enlaces y material relacionado al Curso en sus dis
 ### Material de descarga y enlaces de interés:
 
 - [Día 1: Introducción a flujos de trabajo con KNIME ](https://drive.google.com/drive/folders/1tNo-96HIrlWgYJUWwLtTRvMRWp1LbiO5?usp=sharing):
-_A través de un curso desde cero de KNIME podrás aprender a manipular y hacer análisis de datos sin programar, además de utilizar también la herramienta de RDKit para análisis de moléculas en química computacional_
+_Descripción: A través de un curso desde cero de KNIME podrás aprender a manipular y hacer análisis de datos sin programar, además de utilizar también la herramienta de RDKit para análisis de moléculas en química computacional_
 
-- [Día 2: Representación digital de moléculas ](https://drive.google.com/file/d/1w4eRhotTUwq3H-JAjWpeDBNChYR1ie_M/view?usp=sharing):
-_Este cuaderno de Google Colab se presenta como una guía para la preparación de archivos de macromoléculas y moléculas pequeñas, utilizando herramientas como CHARMM-GUI, VMD, Openbabel, Autodocktools, entre otras, para ejecutar docking molecular a través de software Autodock-Vina y Autodock-GPU. El cuaderno comprende etapas de preparación de receptores proteicos, así como también la manipulación de distintos formatos de archivos de moléculas y su transformación._
+- [Día 2: Representación digital de moléculas ](https://drive.google.com/drive/folders/10PFbmMftgJteEu41l0LerzW30NraHveq?usp=sharing):
+_Descripción: En esta sesión aprenderemos cómo se representan las moléculas en distintos formatos digitales y cómo preparar y convertir archivos de moléculas pequeñas usando herramientas como Open Babel y RDKit. Exploraremos representaciones lineales, como SMILES, y formatos estructurales como MOL, SDF, MOL2 y PDB, que permiten almacenar información sobre la conectividad y, según el formato, las coordenadas tridimensionales de las moléculas. También revisaremos cómo elegir el formato adecuado para distintos programas y etapas de trabajo._
 
-- [Día 3: Imágenes de moléculas para productos científicos](https://drive.google.com/drive/folders/1CIf_1hinSwKwGmmzV5LHUOxBrbXpTeXE?usp=drive_link):
-_Descripcion: Aqui encontraremos materiales para realizar la parte practica de la clase correspondiente a los estudios QSAR. Tendremos dos programas libres que corren sobre java (instalan su propio entorno si hace falta) uno para el cálculo de los de los descriptores moleculares y el otro para el desarrollo de modelos QSAR. Además en la carpeta tendremos la base de datos de los compuestos que emplearemos como ejemplo en la parte práctica del curso._
+- [Día 3: Imágenes de moléculas para productos científicos](https://drive.google.com/drive/folders/1K7pEQ22FIxS2viY5HTCRp9Hi83gSQKt2?usp=sharing):
+_Descripción: En esta sesión conoceremos programas para visualizar y explorar estructuras moleculares en 3D. Revisaremos herramientas como VMD, ChimeraX y PyMOL para observar proteínas, ligandos y otros sistemas moleculares, y aprenderemos a preparar imágenes claras y atractivas para presentaciones, pósteres y publicaciones científicas. También exploraremos QuteMol como alternativa para generar representaciones visuales de moléculas.._
 
 #### Presentaciones curso Quimioinformática:
 
