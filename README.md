@@ -46,9 +46,7 @@ _Descripción: En esta sesión conoceremos programas para visualizar y explorar 
 
 ### Autoría y Agradecimientos:
 
-En el caso del notebook en Google Colab del curso de Introducción a la Metagenómica ha sido desarrollado por el [Dr. Raúl Arias-Carrasco](https://scholar.google.com/citations?user=WRPcvtMAAAAJ&hl=es), tomando como base el material desarrollado por [Callahan y cols](https://f1000research.com/articles/5-1492/v2), agregando visualizaciones y algunos análisis típicos.
-
-En el caso de los notebooks en Google Colab del curso de Introducción a la Quimioinformática han sido desarrollados por el [Dr. Matias Zuñiga-Bustos](https://scholar.google.com/citations?user=_BUA0-YAAAAJ&hl=es), tomando como base para algunos prácticos el material desarrollado por [Engelberger y cols](https://pubs.acs.org/doi/full/10.1021/acs.jchemed.1c00022)
+El material utilizado para el curso ha sido desarrollado por el [Dr. Matias Zuñiga-Bustos] y por los estudiantes [Paulina Valenzuela Hormazábal] y [Juan Cantos], pertenecientes al grupo Zlab-UTEM.
 
 
 ******
