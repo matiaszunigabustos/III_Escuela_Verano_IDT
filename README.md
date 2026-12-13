@@ -37,11 +37,11 @@ _Descripción: En esta sesión aprenderemos cómo se representan las moléculas 
 - [Día 3: Imágenes de moléculas para productos científicos](https://drive.google.com/drive/folders/1K7pEQ22FIxS2viY5HTCRp9Hi83gSQKt2?usp=sharing):
 _Descripción: En esta sesión conoceremos programas para visualizar y explorar estructuras moleculares en 3D. Revisaremos herramientas como VMD, ChimeraX y PyMOL para observar proteínas, ligandos y otros sistemas moleculares, y aprenderemos a preparar imágenes claras y atractivas para presentaciones, pósteres y publicaciones científicas. También exploraremos QuteMol como alternativa para generar representaciones visuales de moléculas.._
 
-#### Presentaciones curso Quimioinformática:
+#### Presentaciones:
 
-- Día 01 - [Manejo de Archivos de Moléculas y Procesamiento](https://drive.google.com/file/d/1AgGDU9Zr-QLU2bXMhv_BPzGIgtJIJ7oS/view?usp=sharing)
-- Día 02 - 
-- Día 03 - [Docking Molecular Proteína-Ligando](https://drive.google.com/file/d/1_5SaLcDs9JhqqJ1XP3MK53UAD8vtSHNR/view?usp=sharing)
+- Día 01 - [KNIME](https://drive.google.com/file/d/1wFzPV2dRJMQfHQSCx1qqsW0EImAcrGbe/view?usp=drive_link)
+- Día 02 - [Transformación de Moléculas]()
+- Día 03 - [Visualización de Moléculas]()
 
 
 ### Autoría y Agradecimientos:
