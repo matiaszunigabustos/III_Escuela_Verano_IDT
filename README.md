@@ -46,7 +46,7 @@ _Descripción: En esta sesión conoceremos programas para visualizar y explorar 
 
 ### Autoría y Agradecimientos:
 
-El material utilizado para el curso ha sido desarrollado por el [Dr. Matias Zuñiga-Bustos] y por los estudiantes [Paulina Valenzuela Hormazábal] y [Juan Cantos], pertenecientes al grupo Zlab-UTEM.
+El material utilizado para el curso ha sido desarrollado por el [Dr. Matias Zuñiga-Bustos](Dr. Matias Zuñiga-Bustos) y por los estudiantes [Paulina Valenzuela Hormazábal] y [Juan Cantos], pertenecientes al grupo Zlab-UTEM.
 
 
 ******
