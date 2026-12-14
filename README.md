@@ -22,7 +22,7 @@ Los invitamos además a revisar nuestro programa de [**Doctorado en Informática
 - [Dr. Matias Zuñiga-Bustos](https://scholar.google.com/citations?user=_BUA0-YAAAAJ&hl=es), Universidad Tecnológica Metropolitana - UTEM (Chile).
 
 
-## Material de formación práctica en bioinformática
+## Material de formación práctica en Herramientas de Quimioinformática
 
 A continuación, encontrarán enlaces y material relacionado al Curso en sus distintas jornadas.
 
