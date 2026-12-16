@@ -41,7 +41,7 @@ _Descripción: En esta sesión conoceremos programas para visualizar y explorar 
 
 - Día 01 - [KNIME](https://drive.google.com/file/d/1wFzPV2dRJMQfHQSCx1qqsW0EImAcrGbe/view?usp=drive_link)
 - Día 02 - [Transformación de Moléculas](https://drive.google.com/file/d/1eBRsodjnELCA1ITCFBYqOm-1sZ6bwF-L/view?usp=sharing)
-- Día 03 - [Visualización de Moléculas]()
+- Día 03 - [Visualización de Moléculas](https://drive.google.com/file/d/1MoiF7adyH7zQPuziAuABjbG_gzXFiS0E/view?usp=sharing)
 
 
 ### Autoría y Agradecimientos:
